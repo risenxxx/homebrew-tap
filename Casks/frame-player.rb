@@ -1,6 +1,6 @@
 cask "frame-player" do
-  version "1.49.1"
-  sha256 "b194ab5f072458981812a79ce70955140dc3a469de19d05da5e4bddad17baa0f"
+  version "1.50.0"
+  sha256 "ef49101773748fd14bea0608993bfee383eb97c67f16494ce32a918604236bc0"
 
   url "https://github.com/risenxxx/frame-player/releases/download/v#{version}/FramePlayer_#{version}_aarch64.dmg",
       verified: "github.com/risenxxx/frame-player/"
