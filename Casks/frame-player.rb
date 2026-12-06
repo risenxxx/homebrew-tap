@@ -2,8 +2,7 @@ cask "frame-player" do
   version "1.52.0"
   sha256 "0ae755798cf32d38fd794d276eae04596e0cde80ba7de4e554a5ec5b6b538a73"
 
-  url "https://github.com/risenxxx/frame-player/releases/download/v#{version}/FramePlayer_#{version}_aarch64.dmg",
-      verified: "github.com/risenxxx/frame-player/"
+  url "https://github.com/risenxxx/frame-player/releases/download/v#{version}/FramePlayer_#{version}_aarch64.dmg"
   name "Frame Player"
   desc "Video player built on libmpv: files, links and live torrent streaming"
   homepage "https://github.com/risenxxx/frame-player"
@@ -15,7 +14,7 @@ cask "frame-player" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "Frame Player.app"
 
